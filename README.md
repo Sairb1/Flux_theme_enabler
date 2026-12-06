@@ -1,12 +1,12 @@
 <div align="center">
-
+<img width="1774" height="887" alt="<img width="1774" height="887" alt="flux" src="https://github.com/user-attachments/assets/a051525d-7b09-4b5e-953d-af6872760b34" />
+" />
 <img width="1774" height="887" alt="ChatGPT Image May 18, 2026, 09_47_59 AM" src="https://github.com/user-attachments/assets/49692c6a-1c9d-4f88-9a80-58bfec652e12" />
 
-![Uploading flux.png…]()
 
 <img src="https://img.shields.io/badge/FluxThemeEnabler-v4.0-blueviolet?style=for-the-badge&logo=android" alt="FluxThemeEnabler"/>
 <br/>
-<img src="https://img.shields.io/badge/C%20ColorOS17-Supported-brightgreen?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/%20OPLUS-Devices-Supported-brightgreen?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/OxygenOS16-Supported-orange?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-red?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Telegram-colorosmodules-blue?style=for-the-badge&logo=telegram"/>
