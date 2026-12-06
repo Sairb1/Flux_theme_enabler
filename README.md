@@ -1,6 +1,5 @@
 <div align="center">
 <img width="1774" height="887" alt="<img width="1774" height="887" alt="flux" src="https://github.com/user-attachments/assets/a051525d-7b09-4b5e-953d-af6872760b34" />
-" />
 <img width="1774" height="887" alt="ChatGPT Image May 18, 2026, 09_47_59 AM" src="https://github.com/user-attachments/assets/49692c6a-1c9d-4f88-9a80-58bfec652e12" />
 
 
