@@ -242,7 +242,7 @@ For updates, support, and future ColorOS modules:
 | Role | Name |
 |---|---|
 | Developer | Ayan (@imnotaino) |
-| Target OS | RUI7 / COS16 / OOS16 |
+| Target OS | All Oplus Devices with Android 15+ |
 | Theme | O+ Flux Theme 2.0 |
 
 ---
