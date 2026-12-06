@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/FluxThemeEnabler-v4.0-blueviolet?style=for-the-badge&logo=android" alt="FluxThemeEnabler"/>
 <br/>
-<img src="https://img.shields.io/badge/%20OPLUS-Devices-Supported-brightgreen?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/%20ColorOS17-Supported-brightgreen?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/OxygenOS16-Supported-orange?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-red?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Telegram-colorosmodules-blue?style=for-the-badge&logo=telegram"/>
